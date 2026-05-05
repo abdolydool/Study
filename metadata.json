@@ -1,0 +1,8 @@
+{
+  "name": "EduPeak GL Excellence",
+  "description": "Premium GL Assessment revision platform with AI-powered comprehension marking, quantitative forges, and immersive spelling labs.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
